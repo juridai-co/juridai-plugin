@@ -1,0 +1,25 @@
+{
+  "name": "juridai",
+  "displayName": "JuridAI",
+  "version": "1.0.0",
+  "description": "Derecho colombiano verificado en la fuente oficial: citas de las altas cortes, vigencia y texto de cada artículo, subreglas, términos e intereses, con skills para revisar un escrito, revisar una demanda, subsanar una inadmisión y liquidar el crédito.",
+  "author": {
+    "name": "JuridAI",
+    "email": "contacto@juridai.co",
+    "url": "https://www.juridai.co"
+  },
+  "homepage": "https://www.juridai.co/mcp",
+  "keywords": [
+    "colombia",
+    "derecho colombiano",
+    "jurisprudencia",
+    "legal research",
+    "case law",
+    "abogados"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.juridai.co/mcp",
+  "supportUrl": "https://www.juridai.co/contacto",
+  "privacyPolicyUrl": "https://www.juridai.co/legal/privacidad",
+  "termsOfServiceUrl": "https://www.juridai.co/legal/terminos"
+}

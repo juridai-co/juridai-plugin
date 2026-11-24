@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "juridai": {
+      "type": "http",
+      "url": "https://mcp.juridai.co/mcp"
+    }
+  }
+}
