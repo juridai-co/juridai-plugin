@@ -18,7 +18,8 @@ rige hoy y con qué texto.
 
 - **verificar-escrito**: revisa cada sentencia y cada artículo que cita un escrito (demanda,
   tutela, recurso, memorial o un texto redactado con IA) y devuelve cada cita con su estado, su
-  fuente oficial y el lugar del escrito donde aparece.
+  fuente oficial y el lugar del escrito donde aparece. Si el escrito le atribuye algo a una
+  sentencia, busca esa frase en el texto oficial y muestra el párrafo para compararla.
 - **revisar-demanda**: compara una demanda civil, de familia, ejecutiva o laboral con el texto
   vigente de los requisitos y anexos de la ley, antes de radicarla.
 - **subsanar-inadmision**: calcula la fecha límite para subsanar en días hábiles, contrasta cada
@@ -45,8 +46,9 @@ argumentos de las herramientas, y solo van a `https://mcp.juridai.co`:
 - la cita o la norma que se va a comprobar (por ejemplo, «T-760 de 2008» o «artículo 90 de la
   Ley 1564 de 2012»);
 - en `verificar_escrito`, la lista de citas que Claude saca del escrito, con la página, el lugar
-  y la frase del escrito que contiene cada una, sin nombres de personas, cédulas, NIT ni datos de
-  contacto (la skill los reemplaza); el documento completo no se envía;
+  y la frase del escrito que contiene cada una o que le atribuye algo a la sentencia, sin nombres
+  de personas, cédulas, NIT ni datos de contacto (la skill los reemplaza); el documento completo no
+  se envía;
 - en `revisar_demanda` y `subsanar_inadmision`, el texto completo de la demanda o del auto que el
   usuario comparte, porque la revisión se hace sobre el documento: JuridAI lo usa solo para
   responder esa consulta, lo procesa en memoria y no lo guarda ni lo registra;
@@ -63,10 +65,11 @@ https://www.juridai.co/legal/privacidad
 
 ## Límites
 
-Solo cubre derecho colombiano. Comprueba existencia, identidad y vigencia, no que una sentencia
-diga lo que un escrito le atribuye. Los términos no conocen las suspensiones de un despacho
-concreto. El liquidador no aplica tasas pactadas ni revisa el tope de usura. Es una herramienta
-de apoyo: el abogado decide y responde por el escrito.
+Solo cubre derecho colombiano. Comprueba existencia, identidad y vigencia, y busca en la sentencia
+la frase que un escrito le atribuye cuando está textual o casi textual. Si la sentencia lo dice con
+otras palabras, no lo confirma ni lo niega: el abogado lee el párrafo y decide. Los términos no
+conocen las suspensiones de un despacho concreto. El liquidador no aplica tasas pactadas ni revisa
+el tope de usura. Es una herramienta de apoyo: el abogado decide y responde por el escrito.
 
 ## In English
 
