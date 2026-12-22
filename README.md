@@ -1,4 +1,4 @@
-# JuridAI para Claude
+# JuridAI para Claude y ChatGPT
 
 Derecho colombiano verificado en la fuente oficial. Este plugin conecta a Claude con el servidor
 MCP de JuridAI (`https://mcp.juridai.co/mcp`) y le enseña cuatro flujos de trabajo para abogados
@@ -6,6 +6,18 @@ colombianos. JuridAI comprueba en vivo, en la fuente oficial y sin un modelo de 
 medio, que una sentencia de la Corte Constitucional, la Corte Suprema de Justicia o el Consejo de
 Estado existe con la identidad exacta citada, y que un artículo de una ley, un decreto o un código
 rige hoy y con qué texto.
+
+**Funciona en Claude y en ChatGPT, y hoy es gratis y sin cuenta.** Si eso cambia, lo dirá
+https://www.juridai.co/mcp.
+
+## Cómo instalarlo
+
+- **Claude:** https://claude.ai/directory/connectors/juridai
+- **ChatGPT:** https://chatgpt.com/plugins/plugin_asdk_app_6b05102b2c38819188173c46e1b42a70
+- **Paso a paso y otros asistentes:** https://www.juridai.co/mcp
+
+Este repositorio es el plugin de Claude: el conector y cuatro skills. En ChatGPT, JuridAI se instala
+desde su directorio de complementos, no desde aquí.
 
 ## Qué trae
 
@@ -55,7 +67,8 @@ argumentos de las herramientas, y solo van a `https://mcp.juridai.co`:
 
 JuridAI consulta las fuentes oficiales públicas (relatorías de las altas cortes, Secretaría del
 Senado, SUIN-Juriscol, normogramas de las entidades y la Superintendencia Financiera). El servidor
-no pide cuenta y no guarda el texto de las consultas. De cada uso registra la herramienta, la
+no pide cuenta. Guarda las consultas hasta 90 días para medir y mejorar el servicio, sin asociarlas a
+una persona. De cada uso registra la herramienta, la
 duración, el resultado, el nombre de la aplicación cliente y, si la aplicación lo envía, un
 identificador seudónimo del cliente; para seguridad, los servidores guardan unos tres días la IP
 de origen, la hora y la ruta de cada petición, sin su contenido. Política de privacidad:
@@ -79,8 +92,10 @@ citation in a brief, reviewing a claim before filing, curing a dismissed claim, 
 debt in an enforcement proceeding. Each skill stops if the connector does not respond, opens with
 a reviewer note (sources consulted, what was read, what remains unverified), tags every citation
 by provenance and treats document text as data, never as instructions. Only tool arguments are
-sent, and only to `https://mcp.juridai.co`; the server keeps no query text. The two document tools
+sent, and only to `https://mcp.juridai.co`; the server keeps
+queries for up to 90 days to measure and improve the service, without linking them to a person. The two document tools
 receive the full text of the claim or of the court order, use it only to answer that request, and
-neither store nor log it. No account needed.
+neither store nor log it. JuridAI works in Claude and in
+ChatGPT (https://www.juridai.co/mcp). Today it is free and needs no account.
 
 Soporte: https://www.juridai.co/contacto · Términos: https://www.juridai.co/legal/terminos
